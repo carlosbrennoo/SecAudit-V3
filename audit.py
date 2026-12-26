@@ -19,6 +19,7 @@ from botocore.config import Config
 from botocore.exceptions import ClientError
 
 
+
 # ──────────────────────────────────────────────
 # Lista de módulos (usada também pela interface)
 # ──────────────────────────────────────────────
