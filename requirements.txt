@@ -1,0 +1,4 @@
+boto3
+customtkinter
+openai
+keyring
